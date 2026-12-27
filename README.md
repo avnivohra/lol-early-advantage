@@ -2,7 +2,9 @@
 
 In League of Legends, two teams of five try to destroy each other's base. Along the way they fight over kills, towers and neutral monsters like dragons. This project looks at how often the team that gets each of these first goes on to win, using about 37,000 professional games from September 2019 to September 2024.
 
-Tools: SQL (SQLite), Python (pandas, statsmodels, matplotlib)
+Tools: SQL (SQLite), Python (pandas, statsmodels, matplotlib), Tableau
+
+[Interactive dashboard on Tableau Public](https://public.tableau.com/views/EarlyleadsinproLeagueofLegends/EarlyleadsinproLeagueofLegends)
 
 ## Findings
 
